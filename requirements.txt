@@ -1,0 +1,5 @@
+ultralytics>=8.0
+opencv-python>=4.8
+pyyaml>=6.0
+pandas>=2.0
+matplotlib>=3.7
